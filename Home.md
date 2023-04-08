@@ -1,1 +1,2 @@
-Welcome to the opensauce wiki!
+# Commit Convention
+Tag 규칙
