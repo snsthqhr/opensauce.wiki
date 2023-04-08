@@ -1,4 +1,4 @@
-# Commit Convention
+````# Commit Convention
 Tag 규칙
 1. Header: [Tag]: <Subject>(#issue number)
 (관련 이슈 있는경우 넘버 작성할것)
